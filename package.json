@@ -1,0 +1,21 @@
+{
+  "name": "reporeel-studio",
+  "version": "0.1.0",
+  "description": "Turn GitHub repos into social carousels, YouTube Shorts scripts, captions, and launch assets.",
+  "type": "module",
+  "private": false,
+  "scripts": {
+    "start": "node server.mjs",
+    "test": "node --test tests/*.test.mjs",
+    "ci": "npm test"
+  },
+  "keywords": [
+    "github",
+    "open-source",
+    "creator-tools",
+    "carousel",
+    "youtube-shorts",
+    "developer-marketing"
+  ],
+  "license": "MIT"
+}

@@ -1,0 +1,128 @@
+{
+  "title": "10 GitHub repos that feel too useful to be free",
+  "subtitle": "Open-source tools that replace expensive workflows",
+  "angle": "free open-source alternatives",
+  "callToAction": "Save this list, verify the claims, and star the projects you actually use.",
+  "projects": [
+    {
+      "name": "yt-dlp",
+      "category": "Media downloader",
+      "paidAlternative": "platform download features",
+      "priceNote": "often compared with paid offline-download workflows",
+      "proof": "Verify supported sites and platform terms before publishing.",
+      "hook": "Download and archive video or audio from hundreds of supported sites from one command-line tool.",
+      "repo": "https://github.com/yt-dlp/yt-dlp",
+      "homepage": "https://github.com/yt-dlp/yt-dlp",
+      "visualHint": "terminal download running next to a clean supported-sites list",
+      "tags": ["cli", "media", "python"]
+    },
+    {
+      "name": "Ollama",
+      "category": "Local AI runner",
+      "paidAlternative": "hosted model APIs",
+      "priceNote": "can run compatible models locally when hardware supports them",
+      "proof": "Confirm model license, hardware needs, and output quality for each use case.",
+      "hook": "Run open models on your laptop or workstation with a small developer-friendly CLI.",
+      "repo": "https://github.com/ollama/ollama",
+      "homepage": "https://ollama.com",
+      "visualHint": "local model prompt running in a terminal with a model library panel",
+      "tags": ["ai", "local-first", "llm"]
+    },
+    {
+      "name": "Fooocus",
+      "category": "Image generation UI",
+      "paidAlternative": "image generation subscriptions",
+      "priceNote": "can generate locally if the user has the required GPU setup",
+      "proof": "Verify hardware requirements and model licensing before recommending it.",
+      "hook": "A focused local image generation interface for creators who want control over the workflow.",
+      "repo": "https://github.com/lllyasviel/Fooocus",
+      "homepage": "https://github.com/lllyasviel/Fooocus",
+      "visualHint": "four-up image grid with prompt controls and generation settings",
+      "tags": ["ai", "images", "creative"]
+    },
+    {
+      "name": "Whisper",
+      "category": "Speech transcription",
+      "paidAlternative": "meeting transcription tools",
+      "priceNote": "open model that can power custom transcription workflows",
+      "proof": "Check model limits, language support, and deployment costs for the target audience.",
+      "hook": "OpenAI's speech recognition model family can be used to build transcription and translation workflows.",
+      "repo": "https://github.com/openai/whisper",
+      "homepage": "https://openai.com/research/whisper",
+      "visualHint": "audio waveform turning into timestamped transcript blocks",
+      "tags": ["ai", "audio", "transcription"]
+    },
+    {
+      "name": "Plausible Analytics",
+      "category": "Privacy analytics",
+      "paidAlternative": "enterprise analytics suites",
+      "priceNote": "self-hosting can reduce vendor spend for teams with infra skill",
+      "proof": "Verify current cloud pricing and self-hosting responsibilities.",
+      "hook": "A lightweight privacy-friendly analytics product with a simple dashboard and self-hosting path.",
+      "repo": "https://github.com/plausible/analytics",
+      "homepage": "https://plausible.io",
+      "visualHint": "minimal analytics dashboard with traffic graph and referral table",
+      "tags": ["analytics", "privacy", "elixir"]
+    },
+    {
+      "name": "AppFlowy",
+      "category": "Workspace docs",
+      "paidAlternative": "team knowledge-base subscriptions",
+      "priceNote": "open-source workspace option for self-hosted or local-first teams",
+      "proof": "Confirm collaboration features and deployment model before comparison.",
+      "hook": "A Notion-style workspace for docs, databases, and team knowledge with open-source control.",
+      "repo": "https://github.com/AppFlowy-IO/AppFlowy",
+      "homepage": "https://appflowy.io",
+      "visualHint": "kanban board and document database in a bright workspace UI",
+      "tags": ["productivity", "workspace", "rust"]
+    },
+    {
+      "name": "Penpot",
+      "category": "Design workspace",
+      "paidAlternative": "design editor subscriptions",
+      "priceNote": "open-source design collaboration for product teams",
+      "proof": "Verify current plan limits and self-hosting requirements.",
+      "hook": "A web-based design and prototyping workspace built around open standards and team collaboration.",
+      "repo": "https://github.com/penpot/penpot",
+      "homepage": "https://penpot.app",
+      "visualHint": "vector canvas with components, layers, and prototype arrows",
+      "tags": ["design", "product", "collaboration"]
+    },
+    {
+      "name": "n8n",
+      "category": "Workflow automation",
+      "paidAlternative": "automation platforms",
+      "priceNote": "self-hosting can unlock high-volume automation without per-task pricing",
+      "proof": "Check license terms, fair-code limits, and current pricing before posting.",
+      "hook": "Build automation flows with API steps, branches, webhooks, and AI nodes in a visual editor.",
+      "repo": "https://github.com/n8n-io/n8n",
+      "homepage": "https://n8n.io",
+      "visualHint": "automation canvas connecting trigger, AI step, condition, and app actions",
+      "tags": ["automation", "workflows", "typescript"]
+    },
+    {
+      "name": "Cal.com",
+      "category": "Scheduling",
+      "paidAlternative": "team scheduling tools",
+      "priceNote": "open-source scheduling with self-hosting options",
+      "proof": "Verify current plan pricing and team feature limits.",
+      "hook": "Scheduling infrastructure for individual calendars, teams, routing, bookings, and embeds.",
+      "repo": "https://github.com/calcom/cal.com",
+      "homepage": "https://cal.com",
+      "visualHint": "booking page and weekly availability grid with time slots",
+      "tags": ["scheduling", "calendar", "typescript"]
+    },
+    {
+      "name": "Bitwarden",
+      "category": "Password management",
+      "paidAlternative": "password manager subscriptions",
+      "priceNote": "free and paid plans vary by personal, family, and organization needs",
+      "proof": "Verify plan details on the official pricing page.",
+      "hook": "Open-source password management across browsers, desktop, mobile, and organizations.",
+      "repo": "https://github.com/bitwarden/server",
+      "homepage": "https://bitwarden.com",
+      "visualHint": "vault list with login details and device previews",
+      "tags": ["security", "passwords", "vault"]
+    }
+  ]
+}

@@ -1,0 +1,89 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <meta name="description" content="RepoReel Studio turns GitHub repositories into carousel slides, YouTube Shorts scripts, captions, and launch checklists.">
+    <title>RepoReel Studio</title>
+    <link rel="stylesheet" href="./styles.css">
+  </head>
+  <body>
+    <main class="shell">
+      <header class="topbar">
+        <div>
+          <p class="eyebrow">RepoReel Studio</p>
+          <h1>Open-source launch pack generator</h1>
+        </div>
+        <div class="topbar-actions">
+          <button class="icon-button" id="loadSample" type="button" title="Load sample data" aria-label="Load sample data">
+            <span aria-hidden="true">R</span>
+          </button>
+          <button class="primary-button" id="downloadPack" type="button">Export Pack</button>
+        </div>
+      </header>
+
+      <section class="workspace">
+        <aside class="panel editor-panel">
+          <div class="panel-heading">
+            <h2>Source</h2>
+            <button id="applyJson" type="button">Apply</button>
+          </div>
+          <label for="titleInput">Title</label>
+          <input id="titleInput" type="text" autocomplete="off">
+          <label for="subtitleInput">Subtitle</label>
+          <input id="subtitleInput" type="text" autocomplete="off">
+          <label for="dataEditor">Projects JSON</label>
+          <textarea id="dataEditor" spellcheck="false"></textarea>
+          <p class="field-note" id="jsonStatus">Ready</p>
+        </aside>
+
+        <section class="stage-panel">
+          <div class="deck-toolbar">
+            <div>
+              <p class="eyebrow">Carousel</p>
+              <h2 id="slideCount">0 slides</h2>
+            </div>
+            <div class="deck-controls">
+              <button class="icon-button" id="prevSlide" type="button" title="Previous slide" aria-label="Previous slide">
+                <span aria-hidden="true">&lt;</span>
+              </button>
+              <button class="icon-button" id="nextSlide" type="button" title="Next slide" aria-label="Next slide">
+                <span aria-hidden="true">&gt;</span>
+              </button>
+            </div>
+          </div>
+          <div class="phone-frame" aria-live="polite">
+            <article class="slide-card" id="activeSlide"></article>
+          </div>
+          <div class="thumb-strip" id="thumbStrip" aria-label="Slide thumbnails"></div>
+        </section>
+
+        <aside class="panel output-panel">
+          <div class="panel-heading">
+            <h2>Post Kit</h2>
+            <button id="copyCaption" type="button">Copy</button>
+          </div>
+          <div class="score-row">
+            <div>
+              <span id="claimScore">0</span>
+              <p>claims ready</p>
+            </div>
+            <div>
+              <span id="warningCount">0</span>
+              <p>warnings</p>
+            </div>
+          </div>
+          <div class="tabs" role="tablist" aria-label="Post assets">
+            <button class="tab active" data-tab="caption" type="button">Caption</button>
+            <button class="tab" data-tab="script" type="button">Shorts</button>
+            <button class="tab" data-tab="checklist" type="button">Checks</button>
+          </div>
+          <pre id="assetOutput"></pre>
+          <div class="warning-list" id="warningList"></div>
+        </aside>
+      </section>
+    </main>
+
+    <script type="module" src="./app.js"></script>
+  </body>
+</html>
